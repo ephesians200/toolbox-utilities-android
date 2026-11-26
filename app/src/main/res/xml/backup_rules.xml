@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and below. Playlists and settings are backed up; caches and per-device resume
+     positions are not (they are cheap to rebuild and tied to this device's MediaStore ids). -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="love_player_metadata_cache.xml" />
+    <exclude domain="sharedpref" path="love_player_video_resume.xml" />
+</full-backup-content>

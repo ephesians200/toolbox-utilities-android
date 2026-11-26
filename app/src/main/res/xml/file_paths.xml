@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the tool output folder can be shared/opened through the FileProvider (cacheDir/outputs). -->
+<paths>
+    <cache-path name="outputs" path="outputs/" />
+</paths>
